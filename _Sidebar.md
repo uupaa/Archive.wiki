@@ -18,4 +18,4 @@
             - [Tag](./SWFShapeTag)
             - [Morphing](./SWFShapeMorphing)
         - [Gradient](./SWFGradient)
-        - [Bitmap(./SWFBitmap)
+        - [Bitmap](./SWFBitmap)
