@@ -19,3 +19,9 @@
             - [Morphing](./SWFShapeMorphing)
         - [Gradient](./SWFGradient)
         - [Bitmap](./SWFBitmap)
+        - [Font and Text](./SWFFontAndText)
+        - Sounds
+        - [Buttons](./SWFButtons)
+        - [Sprites and Movie Clips](./SWFSpritesAndMovieClips)
+        - Video
+        - [Metadata](./SWFMetadata)
