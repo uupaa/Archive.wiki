@@ -25,3 +25,5 @@
         - [Sprites and Movie Clips](./SWFSpritesAndMovieClips)
         - Video
         - [Metadata](./SWFMetadata)
+        - [Appendix A](./SWFAppendixA)
+        - [Appendix B](./SWFAppendixB)
