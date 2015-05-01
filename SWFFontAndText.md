@@ -519,7 +519,7 @@ Refers to the thickness of the typical stroke used in the font.
 - 2 = thick
 
 Flash Player maintains a selection of CSM tables for many fonts.
-However, if the font is not found in Flash Player's internal table, this hint is used to choose an appropriate table.
+However, if the font is not found in Flash Players internal table, this hint is used to choose an appropriate table.
 
 
 ### ZONERECORD
@@ -685,7 +685,6 @@ which is always kept in sync with the text being displayed.
 If the ReadOnly flag is not set, users may change the value of a text field interactively.
 
 Fonts used by DefineEditText must be defined using DefineFont2, not DefineFont.
-
 
 | field                     | type              | SWF |             |
 |---------------------------|-------------------|-----|-------------|

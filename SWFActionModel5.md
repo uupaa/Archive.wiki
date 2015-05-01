@@ -8,8 +8,7 @@ SWF 5 は、 SWF 4 と似ています。
 
 | Action Type            | Action Name               | SWF |
 |------------------------|---------------------------|-----|
-| スクリプトオブジェクト | [ActionAdd][]             | 5+  |
-|                        | [ActionCallFunction][]    | 5+  |
+| スクリプトオブジェクト | [ActionCallFunction][]    | 5+  |
 |                        | [ActionCallMethod][]      | 5+  |
 |                        | [ActionConstantPool][]    | 5+  |
 |                        | [ActionDefineFunction][]  | 5+  |
@@ -433,7 +432,7 @@ Object 型のものは、 ActionScript の toString() メソッドを呼び出�
 
 | Filed             | Type                  |                           | SWF |
 |-------------------|-----------------------|---------------------------|-----|
-| ActionToString    | ACTIONRECORDHEADER    | ActionCode = 0x48         | 5+  |
+| ActionToString    | ACTIONRECORDHEADER    | ActionCode = 0x4B         | 5+  |
 
 1. オブジェクトをスタックからポップする
 2. 文字列をスタックにプッシュする
@@ -546,16 +545,22 @@ ActionBitOr は 2 つの数値をスタックからポップし、ビットご�
 2. 結果をスタックにプッシュする
 
 ### ActionBitRShift
+
 ActionBitRShift はシフト回数 arg 、 値 value の順にスタックからポップし、
 value は 32 ビットの符号付き整数に変換、arg の下位 5 ビットのみがシフト回数として使用されます。
 arg は右シフトの回数を指します。
 ActionBitRShift は結果の値を S32 型の数値としてスタックにプッシュします。
+
+| Filed             | Type                  |                           | SWF |
+|-------------------|-----------------------|---------------------------|-----|
+| ActionBitRShift   | ACTIONRECORDHEADER    | ActionCode = 0x64         | 5+  |
 
 1. シフト回数をスタックからポップする
 2. 値をスタックからポップする
 3. 結果をスタックにプッシュする
 
 ### ActionBitURShift
+
 ActionBitURShift はシフト回数 arg と、値 value をスタックからポップします。
 値は 32 ビット符号付き整数に変換され、シフト回数は下位 5 ビットのみが使われます。
 arg は右シフトの回数を指します。
@@ -600,7 +605,7 @@ ActionDecrement はスタックから値をポップし、それを数値型に�
 ActionIncrement はスタックから値をポップし、それを数値型に変換した後、
 1 インクリメントした結果をスタックにプッシュします。
 
-| Filed             | Type                  |                           | SWF |
+| filed             | type                  |                           | SWF |
 |-------------------|-----------------------|---------------------------|-----|
 | ActionIncrement   | ACTIONRECORDHEADER    | ActionCode = 0x50         | 5+  |
 
@@ -617,7 +622,7 @@ SWF 5 で ActionPush の機能が拡張され、
 ### ActionPushDuplicate
 ActionPushDuplicate は、スタックの最上段にあるものを複製してスタックにプッシュします。
 
-| Filed             | Type                  |                           | SWF |
+| filed             | type                  |                           | SWF |
 |-------------------|-----------------------|---------------------------|-----|
 | ActionPushDuplicate | ACTIONRECORDHEADER    | ActionCode = 0x4C       | 5+  |
 
@@ -626,7 +631,7 @@ ActionPushDuplicate は、スタックの最上段にあるものを複製して
 ActionReturn は戻り値としてスタック上にプッシュされた値を返します。
 戻り値が不正な値の場合は破棄されます。
 
-| Filed             | Type                  |                           | SWF |
+| filed             | type                  |                           | SWF |
 |-------------------|-----------------------|---------------------------|-----|
 | ActionReturn      | ACTIONRECORDHEADER    | ActionCode = 0x3E         | 5+  |
 
@@ -636,9 +641,9 @@ ActionReturn は戻り値としてスタック上にプッシュされた値を�
 
 ActionStackSwap は、スタック最上段にある 2 つの ScriptAtoms を入れ替えます。
 
-| Filed             | Type                  |                           | SWF |
+| filed             | type                  |                           | SWF |
 |-------------------|-----------------------|---------------------------|-----|
-| ActionStackSwap   | ACTIONRECORDHEADER    | ActionCode = 0x40         | 5+  |
+| ActionStackSwap   | ACTIONRECORDHEADER    | ActionCode = 0x4D         | 5+  |
 
 1. Item1, Item2 の順でスタックからポップする
 2. Item2, Item1 の順でスタックにプッシュする
@@ -648,7 +653,7 @@ ActionStackSwap は、スタック最上段にある 2 つの ScriptAtoms を入
 ActionStoreRegister はスタックの次のオブジェクトを読み込み (ポップしない) 、 4 つのうち 1 つのレジスタに保存します。
 ActionDefineFunction2 が使われている場合、 256 個のレジスタが使用可能になります。
 
-| Filed             | Type                  |                           | SWF |
+| filed             | type                  |                           | SWF |
 |-------------------|-----------------------|---------------------------|-----|
 | ActionStoreRegister | ACTIONRECORDHEADER    | ActionCode = 0x87       | 5+  |
 | RegisterNumber    | UI8                   | レジスタ番号              | 5+  |
@@ -656,8 +661,5 @@ ActionDefineFunction2 が使われている場合、 256 個のレジスタが�
 ActionStoreRegister は、タグ内の RegisterNumber フィールドによりレジスタ番号を決定します。
 
 (TODO: レジスタ番号は 0から始まる? Base Zero?)
-
-
-
 
 

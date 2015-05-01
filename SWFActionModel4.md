@@ -82,7 +82,7 @@ Flash Player はこれにより、アクションシーケンスを前方また�
 
 ActionPush 1つ以上の値をスタックにプッシュします。
 
-| Filed             | Type                  |                           | SWF |
+| filed             | type                  |                           | SWF |
 |-------------------|-----------------------|---------------------------|-----|
 | ActionPush        | ACTIONRECORDHEADER    | ActionCode = 0x96         | 4+  |
 | Type              | UI8                   | 0 = "String" 文字列リテラル             | 4+  |
@@ -117,7 +117,7 @@ ActionPush 1つ以上の値をスタックにプッシュします。
 
 ActionPop は、スタックから値をポップし、スタック上の値を破棄します。
 
-| Filed             | Type                  |                           | SWF |
+| filed             | type                  |                           | SWF |
 |-------------------|-----------------------|---------------------------|-----|
 | ActionPop         | ACTIONRECORDHEADER    | ActionCode = 0x17         | 4+  |
 
@@ -127,22 +127,25 @@ ActionPop は、スタックから値をポップし、スタック上の値を�
 
 ### ActionAdd
 
-| Filed             | Type                  |                           | SWF |
+| filed             | type                  |                           | SWF |
 |-------------------|-----------------------|---------------------------|-----|
 | ActionAdd         | ACTIONRECORDHEADER    | ActionCode = 0x0A         | 4+  |
 
 ### ActionSubtract
-| Filed             | Type                  |                           | SWF |
+
+| filed             | type                  |                           | SWF |
 |-------------------|-----------------------|---------------------------|-----|
 | ActionSubtract    | ACTIONRECORDHEADER    | ActionCode = 0x0B         | 4+  |
 
 ### ActionMultiply
-| Filed             | Type                  |                           | SWF |
+
+| filed             | type                  |                           | SWF |
 |-------------------|-----------------------|---------------------------|-----|
 | ActionMultiply    | ACTIONRECORDHEADER    | ActionCode = 0x0C         | 4+  |
 
 ### ActionDivide
-| Filed             | Type                  |                           | SWF |
+
+| filed             | type                  |                           | SWF |
 |-------------------|-----------------------|---------------------------|-----|
 | ActionDivide      | ACTIONRECORDHEADER    | ActionCode = 0x0D         | 4+  |
 
@@ -168,7 +171,7 @@ ActionAdd, ActionSubtract, ActionMultiply, ActionDivide は以下の動作を行
 
 ActionEquals は、 2 つの値が等しいかテストします。
 
-| Filed             | Type                  |                           | SWF |
+| filed             | type                  |                           | SWF |
 |-------------------|-----------------------|---------------------------|-----|
 | ActionEquals      | ACTIONRECORDHEADER    | ActionCode = 0x0E         | 4+  |
 
@@ -188,7 +191,7 @@ ActionEquals は、 2 つの値が等しいかテストします。
 
 ActionLess は、ある値が他の値より小さいかテストします。
 
-| Filed             | Type                  |                           | SWF |
+| filed             | type                  |                           | SWF |
 |-------------------|-----------------------|---------------------------|-----|
 | ActionLess        | ACTIONRECORDHEADER    | ActionCode = 0x0F         | 4+  |
 
@@ -211,7 +214,7 @@ ActionLess は、ある値が他の値より小さいかテストします。
 
 ActionAnd は 2 つの値の論理積(AND) を実行します。
 
-| Filed             | Type                  |                           | SWF |
+| filed             | type                  |                           | SWF |
 |-------------------|-----------------------|---------------------------|-----|
 | ActionAnd         | ACTIONRECORDHEADER    | ActionCode = 0x10         | 4+  |
 
@@ -229,7 +232,7 @@ ActionAnd は 2 つの値の論理積(AND) を実行します。
 
 ActionOr は、 2 つの値の論理和(OR) を実行します。
 
-| Filed             | Type                  |                           | SWF |
+| filed             | type                  |                           | SWF |
 |-------------------|-----------------------|---------------------------|-----|
 | ActionAdd         | ACTIONRECORDHEADER    | ActionCode = 0x11         | 4+  |
 
@@ -247,8 +250,7 @@ ActionOr は、 2 つの値の論理和(OR) を実行します。
 
 ActionNot は、 1 つの値の論理否定(NOT) を実行します。
 
-
-| Filed             | Type                  |                           | SWF |
+| filed             | type                  |                           | SWF |
 |-------------------|-----------------------|---------------------------|-----|
 | ActionNot         | ACTIONRECORDHEADER    | ActionCode = 0x12         | 4+  |
 
@@ -271,7 +273,7 @@ ActionNot は、 1 つの値の論理否定(NOT) を実行します。
 
 ActionStringEquals は、2 つの文字列が等しいかテストします。
 
-| Filed             | Type                  |                           | SWF |
+| filed             | type                  |                           | SWF |
 |-------------------|-----------------------|---------------------------|-----|
 | ActionStringEquals | ACTIONRECORDHEADER    | ActionCode = 0x13         | 4+  |
 
@@ -290,7 +292,7 @@ ActionStringEquals は、2 つの文字列が等しいかテストします。
 
 ActionStringLength は文字列の長さを取得します。
 
-| Filed             | Type                  |                           | SWF |
+| filed             | type                  |                           | SWF |
 |-------------------|-----------------------|---------------------------|-----|
 | ActionStringLength | ACTIONRECORDHEADER    | ActionCode = 0x14         | 4+  |
 
@@ -301,7 +303,7 @@ ActionStringLength は文字列の長さを取得します。
 
 ActionStringAdd は 2 つの文字列を連結します。
 
-| Filed             | Type                  |                           | SWF |
+| filed             | type                  |                           | SWF |
 |-------------------|-----------------------|---------------------------|-----|
 | ActionStringAdd   | ACTIONRECORDHEADER    | ActionCode = 0x21         | 4+  |
 
@@ -313,7 +315,7 @@ ActionStringAdd は 2 つの文字列を連結します。
 
 ActionStringExtract は、文字列の一部分を取り出します。
 
-| Filed             | Type                  |                           | SWF |
+| filed             | type                  |                           | SWF |
 |-------------------|-----------------------|---------------------------|-----|
 | ActionStringExtract | ACTIONRECORDHEADER    | ActionCode = 0x15       | 4+  |
 
@@ -330,7 +332,7 @@ ActionStringExtract は、文字列の一部分を取り出します。
 
 ActionStringLess は、文字列が他の文字列より小さいかテストします。
 
-| Filed             | Type                  |                           | SWF |
+| filed             | type                  |                           | SWF |
 |-------------------|-----------------------|---------------------------|-----|
 | ActionStringExtract | ACTIONRECORDHEADER    | ActionCode = 0x29       | 4+  |
 
@@ -348,7 +350,7 @@ ActionStringLess は、文字列が他の文字列より小さいかテストし
 ActionMBStringLength は、マルチバイト文字列の長さを取得します。
 2 バイト文字をサポートするシステムでは、 2 バイト文字が 1 文字としてカウントされます。
 
-| Filed             | Type                  |                           | SWF |
+| filed             | type                  |                           | SWF |
 |-------------------|-----------------------|---------------------------|-----|
 | ActionMBStringLength | ACTIONRECORDHEADER    | ActionCode = 0x31      | 4+  |
 
@@ -360,7 +362,7 @@ ActionMBStringLength は、マルチバイト文字列の長さを取得しま�
 ActionMBStringExtract は、マルチバイト文字列の長さを取得します。
 2 バイト文字をサポートするシステムでは、 2 バイト文字が 1 文字としてカウントされます。
 
-| Filed             | Type                  |                           | SWF |
+| filed             | type                  |                           | SWF |
 |-------------------|-----------------------|---------------------------|-----|
 | ActionMBStringExtract | ACTIONRECORDHEADER    | ActionCode = 0x35      | 4+  |
 
@@ -379,7 +381,7 @@ ActionMBStringExtract は、マルチバイト文字列の長さを取得しま�
 
 ActionToInteger は、 1 つの値を整数型に変換します。
 
-| Filed             | Type                  |                           | SWF |
+| filed             | type                  |                           | SWF |
 |-------------------|-----------------------|---------------------------|-----|
 | ActionToInteger   | ACTIONRECORDHEADER    | ActionCode = 0x18         | 4+  |
 
@@ -392,7 +394,7 @@ ActionToInteger は、 1 つの値を整数型に変換します。
 
 ActionCharToAscii は、 文字を ASCII コードに変換します。
 
-| Filed             | Type                  |                           | SWF |
+| filed             | type                  |                           | SWF |
 |-------------------|-----------------------|---------------------------|-----|
 | ActionCharToAscii | ACTIONRECORDHEADER    | ActionCode = 0x32         | 4+  |
 
@@ -404,7 +406,7 @@ ActionCharToAscii は、 文字を ASCII コードに変換します。
 
 ActionAsciiToChar は、 文字コードの値を ASCII 文字に変換します。
 
-| Filed             | Type                  |                           | SWF |
+| filed             | type                  |                           | SWF |
 |-------------------|-----------------------|---------------------------|-----|
 | ActionAsciiToChar | ACTIONRECORDHEADER    | ActionCode = 0x33         | 4+  |
 
@@ -416,7 +418,7 @@ ActionAsciiToChar は、 文字コードの値を ASCII 文字に変換します
 
 ActionMBCharToAscii は、 マルチバイト文字を文字コードに変換します。
 
-| Filed             | Type                  |                           | SWF |
+| filed             | type                  |                           | SWF |
 |-------------------|-----------------------|---------------------------|-----|
 | ActionMBCharToAscii | ACTIONRECORDHEADER    | ActionCode = 0x36       | 4+  |
 
@@ -430,7 +432,7 @@ ActionMBCharToAscii は、 マルチバイト文字を文字コードに変換�
 
 ActionMBAsciiToChar は、 文字コードの値をマルチバイト文字に変換します。
 
-| Filed             | Type                  |                           | SWF |
+| filed             | type                  |                           | SWF |
 |-------------------|-----------------------|---------------------------|-----|
 | ActionMBAsciiToChar | ACTIONRECORDHEADER    | ActionCode = 0x37       | 4+  |
 
@@ -448,7 +450,7 @@ ActionMBAsciiToChar は、 文字コードの値をマルチバイト文字に�
 
 ActionJump は、無条件分岐を作成します。
 
-| Filed             | Type                  |                           | SWF |
+| filed             | type                  |                           | SWF |
 |-------------------|-----------------------|---------------------------|-----|
 | ActionJump        | ACTIONRECORDHEADER    | ActionCode = 0x99         | 4+  |
 | BranchOffset      | SI16                  | オフセット                | 4+  |
@@ -462,7 +464,7 @@ ActionJump は BranchOffset フィールドのバイト数をプログラムカ�
 
 ActionIf は、条件テスト付きの分岐を作成します。
 
-| Filed             | Type                  |                           | SWF |
+| filed             | type                  |                           | SWF |
 |-------------------|-----------------------|---------------------------|-----|
 | ActionIf          | ACTIONRECORDHEADER    | ActionCode = 0x9D         | 4+  |
 | BranchOffset      | SI16                  | オフセット                | 4+  |
@@ -482,7 +484,7 @@ ActionIf は、条件テスト付きの分岐を作成します。
 
 ActionCall は、サブルーチンを呼び出します。
 
-| Filed             | Type                  |                           | SWF |
+| filed             | type                  |                           | SWF |
 |-------------------|-----------------------|---------------------------|-----|
 | ActionCall       | ACTIONRECORDHEADER    | ActionCode = 0x9E          | 4+  |
 
@@ -502,7 +504,7 @@ ActionCall は、サブルーチンを呼び出します。
 
 ActionGetVariable は、変数の値を取得します。
 
-| Filed             | Type                  |                           | SWF |
+| filed             | type                  |                           | SWF |
 |-------------------|-----------------------|---------------------------|-----|
 | ActionGetVariable | ACTIONRECORDHEADER    | ActionCode = 0x1C         | 4+  |
 
@@ -520,7 +522,7 @@ ActionGetVariable は、変数の値を取得します。
 ActionSetVariable は、変数の値を設定します。
 
 
-| Filed             | Type                  |                           | SWF |
+| filed             | type                  |                           | SWF |
 |-------------------|-----------------------|---------------------------|-----|
 | ActionSetVariable | ACTIONRECORDHEADER    | ActionCode = 0x1D         | 4+  |
 
@@ -541,7 +543,7 @@ ActionSetVariable は、変数の値を設定します。
 
 ActionGetURL2 は、スタックを使ってURLを取得します。
 
-| Filed             | Type                  |                           | SWF |
+| filed             | type                  |                           | SWF |
 |-------------------|-----------------------|---------------------------|-----|
 | ActionGetURL2     | ACTIONRECORDHEADER    | ActionCode = 0x9A         | 4+  |
 | SendVarsMethod    | UB[2]                 | 0 = None; 1 = GET 2 = POST | 4+ |
@@ -572,7 +574,7 @@ LoadTargetFlag が LoadVariablesFlagなしで指定されている場合は、
 ActionGotoFrame2 は、スタックを使って frame の移動を行います。
 
 
-| Filed             | Type                  |                           | SWF |
+| filed             | type                  |                           | SWF |
 |-------------------|-----------------------|---------------------------|-----|
 | ActionGotoFrame2  | ACTIONRECORDHEADER    | ActionCode = 0x9F         | 4+  |
 | Reserved          | UB[4]                 | Always 0                  | 4+  |
@@ -591,49 +593,140 @@ ActionGotoFrame2 は、スタックを使って frame の移動を行います�
 
 ActionSetTarget2 は、スタックを使ってカレントコンテキストを設定します。
 
-TODO:
+| filed             | type                  |                           | SWF |
+|-------------------|-----------------------|---------------------------|-----|
+| ActionSetTarget2  | ACTIONRECORDHEADER    | ActionCode = 0x20         | 4+  |
+
+ActionSetTarget2 pops the target off the stack and makes it the current active context.
+This action behaves exactly like ActionSetTarget but is stack based to enable the target path to be the result of expression evaluation.
 
 ### ActionGetProperty
 
 ActionGetProperty は、ファイルのプロパティを取得します。
 
-TODO:
+| filed             | type                  |                           | SWF |
+|-------------------|-----------------------|---------------------------|-----|
+| ActionGetProperty | ACTIONRECORDHEADER    | ActionCode = 0x22         | 4+  |
+
+ActionGetProperty does the following:
+
+1. Pops index off the stack.
+2. Pops target off the stack.
+3. Retrieves the value of the property enumerated as index from the movie clip with target path target and pushes the value to the stack.
+
+The following table lists property index values.
+
+| Property          | Value | SWF |
+|-------------------|-------|-----|
+| _X                | 0     | 4+  |
+| _Y                | 1     | 4+  |
+| _xscale           | 2     | 4+  |
+| _yscale           | 3     | 4+  |
+| _currentframe     | 4     | 4+  |
+| _totalframes      | 5     | 4+  |
+| _alpha            | 6     | 4+  |
+| _visible          | 7     | 4+  |
+| _width            | 8     | 4+  |
+| _height           | 9     | 4+  |
+| _rotation         | 10    | 4+  |
+| _target           | 11    | 4+  |
+| _framesloaded     | 12    | 4+  |
+| _name             | 13    | 4+  |
+| _droptarget       | 14    | 4+  |
+| _url              | 15    | 4+  |
+| _highquality      | 16    | 4+  |
+| _focusrect        | 17    | 4+  |
+| _soundbuftime     | 18    | 4+  |
+| _quality          | 19    | 5+  |
+| _xmouse           | 20    | 5+  |
+| _ymouse           | 21    | 5+  |
 
 ### ActionSetProperty
 
 ActionSetProperty は、ファイルのプロパティを設定します。
 
-TODO:
+| filed             | type                  |                           | SWF |
+|-------------------|-----------------------|---------------------------|-----|
+| ActionSetProperty | ACTIONRECORDHEADER    | ActionCode = 0x23         | 4+  |
+
+ActionSetProperty does the following:
+
+1. Pops a value off the stack.
+2. Pops an index off the stack.
+3. Pops a target off the stack.
+4. Sets the property enumerated as index in the movie clip with the target path target to the value value.
 
 ### ActionCloneSprite
 
 ActionCloneSprite は、スプライトのクローンを作成します。
 
-TODO:
+| filed             | type                  |                           | SWF |
+|-------------------|-----------------------|---------------------------|-----|
+| ActionCloneSprite | ACTIONRECORDHEADER    | ActionCode = 0x24         | 4+  |
+
+ActionCloneSprite does the following:
+
+1. Pops a depth off the stack.
+2. Pops a target off the stack.
+3. Pops a source off the stack.
+4. Duplicates the movie clip source, giving the new instance the name target, at z-order depth
+
 
 ### ActionRemoveSprite
 
 ActionRemoveSprite は、クローンしたスプライトを削除します。
 
-TODO:
+| filed              | type                  |                           | SWF |
+|--------------------|-----------------------|---------------------------|-----|
+| ActionRemoveSprite | ACTIONRECORDHEADER    | ActionCode = 0x25         | 4+  |
+
+ActionRemoveSprite does the following:
+1. Pops a target off the stack.
+2. Removes the clone movie clip that the target path target identifies.
 
 ### ActionStartDrag
 
 ActionStartDrag は、MovieClip の上でドラッグを開始します。
 
-TODO:
+| filed              | type                  |                           | SWF |
+|--------------------|-----------------------|---------------------------|-----|
+| ActionStartDrag    | ACTIONRECORDHEADER    | ActionCode = 0x27         | 4+  |
+
+ActionStartDrag does the following:
+
+1. Pops a target off the stack; target identifies the movie clip to be dragged.
+2. Pops lockcenter off the stack.
+    If lockcenter evaluates to a nonzero value, the center of the dragged movie clip is locked to the mouse position.
+    Otherwise, the movie clip moves relative to the mouse position when the drag started.
+3. Pops constrain off the stack.
+4. If constrain evaluates to a nonzero value:
+    - Pops y2 off the stack.
+    - Pops x2 off the stack.
+    - Pops y1 off the stack.
+    - Pops x1 off the stack.
 
 ### ActionEndDrag
 
 ActionEndDrag は、進行中のドラッグ操作を終了させます。
 
-TODO:
+| filed              | type                  |                           | SWF |
+|--------------------|-----------------------|---------------------------|-----|
+| ActionEndDrag      | ACTIONRECORDHEADER    | ActionCode = 0x28         | 4+  |
 
 ### ActionWaitForFrame2
 
 ActionWaitForFrame2 は、フレームがロードされるまで待ちます。
 
-TODO:
+| filed              | type                  |                           | SWF |
+|--------------------|-----------------------|---------------------------|-----|
+| ActionWaitForFrame2 | ACTIONRECORDHEADER    | ActionCode = 0x8D; Length is always 1 | 4+  |
+
+ActionWaitForFrame2 does the following:
+
+1. Pops a frame off the stack.
+2. If the frame is loaded, skip the next n actions that follow the current action, where n is indicated by SkipCount.
+
+The frame is evaluated in the same way as ActionGotoFrame2.
 
 ## Utilities
 
@@ -641,7 +734,7 @@ TODO:
 
 ActionTrace は、デバッグ用の文字列を出力します。
 
-| Filed             | Type                  |                           | SWF |
+| filed             | type                  |                           | SWF |
 |-------------------|-----------------------|---------------------------|-----|
 | ActionTrace       | ACTIONRECORDHEADER    | ActionCode = 0x26         | 4+  |
 
@@ -656,7 +749,7 @@ Flash Player では何も起こりません。
 
 ActionGetTime は、 Flash Player が起動してからの時間をミリ秒単位で報告します。
 
-| Filed             | Type                  |                           | SWF |
+| filed             | type                  |                           | SWF |
 |-------------------|-----------------------|---------------------------|-----|
 | ActionGetTime     | ACTIONRECORDHEADER    | ActionCode = 0x34         | 4+  |
 
@@ -666,7 +759,7 @@ ActionGetTime は、 Flash Player が起動してからの時間をミリ秒単�
 
 ### ActionRandomNumber
 
-| Filed             | Type                  |                           | SWF |
+| filed             | type                  |                           | SWF |
 |-------------------|-----------------------|---------------------------|-----|
 | ActionRandomNumber | ACTIONRECORDHEADER    | ActionCode = 0x30         | 4+  |
 
@@ -676,3 +769,35 @@ ActionGetTime は、 Flash Player が起動してからの時間をミリ秒単�
 
 
 (TODO: 確認。"maximum" とは? 予めスタックに積まれている値を意味しているのか?)
+
+## ActionFSCommand2
+
+| filed             | type                  |                           | SWF |
+|-------------------|-----------------------|---------------------------|-----|
+| ActionFSCommand2  | ACTIONRECORDHEADER    | ActionCode = 0x2D         | 4+  |
+| TODO              |                       |                           |     |
+
+
+fscommand2(command:String, param1:String, ... param2:String):void
+
+1. 引数の数だけ count を pop (int)
+2. command名 を pop (string)
+3. 引数の値を count 個だけ pop (string1, ... stringN)
+4. command を 取り出した引数で実行し結果を push
+
+
+## フレームレンダリング
+
+1. MCの更新処理
+    - rootから再帰的に行う
+2. ディスプレイリストから削除するオブジェクトを削除
+    - RemoveObject
+3. child MC を再帰的に更新
+    - addされた順で更新する
+4. アクションをキューに追加する
+5. ディスプレイリストに追加するオブジェクトを追加し、更新する
+    - PlaceObject
+6. アクションを実行する
+7. 深度順にレンダリングする
+
+

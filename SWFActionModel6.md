@@ -55,7 +55,7 @@ ActionInstanceOf は、 ActionScript の instanceof() 演算子を実装しま�
 SWF 7 以降では、 ActionInstanceOf はインターフェイスもサポートします。
 右オペランドのコンストラクタに、インターフェイスオブジェクトの参照を渡し、かつ左オペランドがそのインターフェイスを実装している場合、 ActionInstanceOf は、左オペランドが右オペランドのインスタンスであるかどうか、正確に報告します。
 
-| Filed             | Type                  |                           | SWF |
+| filed             | type                  |                           | SWF |
 |-------------------|-----------------------|---------------------------|-----|
 | ActionInstanceOf  | ACTIONRECORDHEADER    | ActionCode = 0x54         | 6+  |
 
@@ -64,9 +64,10 @@ SWF 7 以降では、 ActionInstanceOf はインターフェイスもサポー�
 3. 戻り値 (ブール値) をスタックにプッシュする
 
 ### ActionEnumerate2
+
 ActionEnumerate2 は ActionEnumerate と似ていますが、引数を String 型のオブジェクト名で渡す代わりに、スタック上にオブジェクトの型を入れて渡します。
 
-| Filed             | Type                  |                           | SWF |
+| filed             | type                  |                           | SWF |
 |-------------------|-----------------------|---------------------------|-----|
 | ActionEnumerate2  | ACTIONRECORDHEADER    | ActionCode = 0x55         | 6+  |
 
@@ -82,10 +83,9 @@ ActionStrictEquals は ActionEquals2 と似ていますが、
 引数の型を考慮した等価判定を行います。
 ActionScript で、 === (厳密等価演算子)を実装するのに使われます。
 
-
-| Filed             | Type                  |                           | SWF |
+| filed             | type                  |                           | SWF |
 |-------------------|-----------------------|---------------------------|-----|
-| ActionStrictEquals | ACTIONRECORDHEADER    | ActionCode = 0x66        | 6+  |
+| ActionStrictEquals | ACTIONRECORDHEADER   | ActionCode = 0x66         | 6+  |
 
 1. arg1 と arg2 をスタックからポップする
 2. スタックに Boolean 型の戻り値を 1 つプッシュする
@@ -96,7 +96,7 @@ ActionGreater は、 ActionLess2 と逆のことを行います。
 以前は、引数をプッシュする順番を入れ替えて ActionLess, ActionNot と実行することでエミュレートしていたので ActionGreater はありませんでした。
 しかし、この引数入れ替えによる処理はいくつかのケースで驚いたことが起こっていました。
 
-| Filed             | Type                  |                           | SWF |
+| filed             | type                  |                           | SWF |
 |-------------------|-----------------------|---------------------------|-----|
 | ActionGreater     | ACTIONRECORDHEADER    | ActionCode = 0x67         | 6+  |
 
@@ -109,7 +109,7 @@ ActionGreater は、 ActionLess2 と逆のことを行います。
 ActionStringGreater は、 ActionStringLess と逆のことを行います。
 このアクションコードは、 ActionGreater と同じ理由で追加されました。
 
-| Filed             | Type                  |                           | SWF |
+| filed             | type                  |                           | SWF |
 |-------------------|-----------------------|---------------------------|-----|
 | ActionStringGreater | ACTIONRECORDHEADER    | ActionCode = 0x68       | 6+  |
 

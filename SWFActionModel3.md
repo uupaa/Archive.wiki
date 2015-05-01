@@ -38,7 +38,7 @@ SWF 3 のActionModel は 11個
     - 仕様補足 Actions の長さは明示されていないが、Actions に 0 が現れたら終端とみなす
 - FileAttributes タグの ActionScript3 フィールドに 1 がセットされている時、 DoAction タグの内容は無視する(SWF9+)
 
-| Field         | Type              | SWF |              |
+| field         | type              | SWF |              |
 |---------------|-------------------|-----|--------------|
 | Header        | RECORDHEADER      | 3+  | TagType = 12 |
 | Actions       | ACTIONRECORD[n]   | 3+  | 実行するアクションのリスト(ActionRecord)<br />n=0は許可 |
@@ -80,7 +80,7 @@ stack0  |  "a"    | |  "a"    |            |  "b"    | |  "b"    | |  "b"    | |
 
 ## ACTIONRECORDHEADER
 
-| Field         | Type          | bits    | SWF |              |
+| field         | type          | bits    | SWF |              |
 |---------------|---------------|---------|-----|--------------|
 | ActionCode    | UI8           | 8       | 3+  | ActionCode   |
 | Length        | UI16          | 16 or 0 | 3+  |              |
@@ -93,9 +93,6 @@ stack0  |  "a"    | |  "a"    |            |  "b"    | |  "b"    | |  "b"    | |
 - ACTIONRECORD は ACTIONRECORDHEADER + ActionData の塊
 - ActionDataが存在する場合は ActionCode の上位ビットは 1 にセットされる
 
-
-
-
 ## ActionGetURL
 
 - ActionGetURL は UrlString で指定された URL からデータを取得する
@@ -103,7 +100,7 @@ stack0  |  "a"    | |  "a"    |            |  "b"    | |  "b"    | |  "b"    | |
 - URL から取得したデータは TargetString で指定されるフレームに表示(提示?)される(??)
 - "_level0" と "_level1" は特別なターゲット名で、他の SWF ファイルを level 0 と 1 にロードするために使用する
 
-| Field         | Type          | SWF |              |
+| field         | type          | SWF |              |
 |---------------|---------------|-----|--------------|
 | ActionGetURL  | ACTIONRECORDHEADER | 3+  | ActionCode = 0x83 |
 | UrlString     | STRING        | 3+  | ターゲット URL 文字列 |
@@ -121,34 +118,34 @@ stack0  |  "a"    | |  "a"    |            |  "b"    | |  "b"    | |  "b"    | |
 - ActionGoToLabel は、フレームラベルで指定されたフレームに移動する
     - フレームにラベルを関連付けるには FrameLabel タグを使う
 
-| Field             | Type               | SWF |              |
+| field             | type               | SWF |              |
 |-------------------|--------------------|-----|--------------|
 | ActionGotoFrame   | ACTIONRECORDHEADER | 3+  | ActionCode = 0x81 (Length = 2) |
 | Frame             | UI16               | 3+  | FrameIndex   |
 
-| Field             | Type               | SWF |              |
+| field             | type               | SWF |              |
 |-------------------|--------------------|-----|--------------|
 | ActionNextFrame   | ACTIONRECORDHEADER | 3+  | ActionCode = 0x04 |
 
-| Field             | Type               | SWF |              |
+| field             | type               | SWF |              |
 |-------------------|--------------------|-----|--------------|
 | ActionPrevFrame   | ACTIONRECORDHEADER | 3+  | ActionCode = 0x05 |
 
-| Field             | Type               | SWF |              |
+| field             | type               | SWF |              |
 |-------------------|--------------------|-----|--------------|
 | ActionPlay        | ACTIONRECORDHEADER | 3+  | ActionCode = 0x06 |
 
-| Field             | Type               | SWF |              |
+| field             | type               | SWF |              |
 |-------------------|--------------------|-----|--------------|
 | ActionStop        | ACTIONRECORDHEADER | 3+  | ActionCode = 0x07 |
 
-| Field             | Type               | SWF |              |
+| field             | type               | SWF |              |
 |-------------------|--------------------|-----|--------------|
 | ActionWaitForFrame | ACTIONRECORDHEADER | 3+  | ActionCode = 0x8A (length = 3) |
 | Frame             | UI16              | 3+  | 停止する FrameIndex |
 | SkipCount         | UI8               | フレームが未ロード時にスキップするアクションの数 |
 
-| Field             | Type               | SWF |              |
+| field             | type               | SWF |              |
 |-------------------|--------------------|-----|--------------|
 | ActionGoToLabel   | ACTIONRECORDHEADER | 3 +  | ActionCode = 0x8C |
 | Label             | STRING            | 3+ | フレームラベル
@@ -162,7 +159,7 @@ stack0  |  "a"    | |  "a"    |            |  "b"    | |  "b"    | |  "b"    | |
 
 - ActionToggleQuality は、High と Low で描画品質を切り替える
 
-| Field         | Type          | SWF |              |
+| field         | type          | SWF |              |
 |---------------|---------------|-----|--------------|
 | ActionToggleQualty | ACTIONRECORDHEADER | 3+  | ActionCode = 0x08 |
 
@@ -170,7 +167,7 @@ stack0  |  "a"    | |  "a"    |            |  "b"    | |  "b"    | |  "b"    | |
 
 - ActionStopSounds は、再生中の全ての音声を停止する
 
-| Field         | Type          | SWF |              |
+| field         | type          | SWF |              |
 |---------------|---------------|-----|--------------|
 | ActionStopSounds | ACTIONRECORDHEADER | 3+  | ActionCode = 0x09 |
 
@@ -193,7 +190,7 @@ stack0  |  "a"    | |  "a"    |            |  "b"    | |  "b"    | |  "b"    | |
     - これはアクションのコンテキストを元に戻すという意味になる
     - ターゲット名は DefineSprite と同様
 
-| Field         | Type          | SWF |              |
+| field         | type          | SWF |              |
 |---------------|---------------|-----|--------------|
 | ActionSetTarget | ACTIONRECORDHEADER | 3+  | ActionCode = 0x8B |
 | TargetName    | STRING        | 3++  | アクションターゲットのターゲット |
@@ -204,12 +201,9 @@ stack0  |  "a"    | |  "a"    |            |  "b"    | |  "b"    | |  "b"    | |
     - FrameLabel タグを使うことでフレームにラベルを関連付けることができます。
 
 
-| Field         | Type          | SWF |              |
+| field         | type          | SWF |              |
 |---------------|---------------|-----|--------------|
 | ActionGoToLabel | ACTIONRECORDHEADER | 3+  | ActionCode = 0x8C |
 | Label         | STRING        | 3++  | フレームラベル |
-
-
-
 
 

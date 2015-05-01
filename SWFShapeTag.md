@@ -63,7 +63,7 @@ In addition, DefineShape4 includes new hinting flags UsesNonScalingStrokes and U
 
 | field                     | type              | SWF |             |
 |---------------------------|-------------------|-----|-------------|
-| Header                    | RECORDHEADER      | 8+  | TagType = 33 |
+| Header                    | RECORDHEADER      | 8+  | TagType = 83 |
 | ShapeId                   | UI16              | 8+  | キャラクタ ID |
 | ShapeBounds               | RECT              | 8+  | シェイプの大きさ |
 | EdgeBounds                | RECT              | 8+  | ストロークを含まないシェイプの大きさ |
@@ -72,3 +72,4 @@ In addition, DefineShape4 includes new hinting flags UsesNonScalingStrokes and U
 | UsesNonScalingStrokes     | UB[1]             | 8+  | 1: シェイプに少なくとも 1 つのスケーリングしないストロークを含む |
 | UsesScalingStrokes        | UB[1]             | 8+  | 1: シェイプに少なくとも 1 つのスケーリングするストロークを含む |
 | Shapes                    | SHAPEWITHSTYLE    | 8+  | シェイプ情報 |
+
